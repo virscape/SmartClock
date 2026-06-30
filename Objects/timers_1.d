@@ -1,0 +1,15 @@
+.\objects\timers_1.o: FreeRTOS\Src\timers.c
+.\objects\timers_1.o: E:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\timers_1.o: .\FreeRTOS\Inc\FreeRTOS.h
+.\objects\timers_1.o: E:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\timers_1.o: E:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\timers_1.o: .\FreeRTOS\Inc\FreeRTOSConfig.h
+.\objects\timers_1.o: .\FreeRTOS\Inc\projdefs.h
+.\objects\timers_1.o: .\FreeRTOS\Inc\portable.h
+.\objects\timers_1.o: .\FreeRTOS\Inc\deprecated_definitions.h
+.\objects\timers_1.o: .\FreeRTOS\Inc\portmacro.h
+.\objects\timers_1.o: .\FreeRTOS\Inc\mpu_wrappers.h
+.\objects\timers_1.o: .\FreeRTOS\Inc\task.h
+.\objects\timers_1.o: .\FreeRTOS\Inc\list.h
+.\objects\timers_1.o: .\FreeRTOS\Inc\queue.h
+.\objects\timers_1.o: .\FreeRTOS\Inc\timers.h
